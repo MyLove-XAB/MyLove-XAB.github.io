@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Aobo Xu"
 title_separator          : "-"
 name                     : &name "Aobo Xu"
-description              : &description "personal description"
+description              : &description "Aobo Xu | Reinforcement learning, large language models, knowledge graphs, and intelligent optimization."
 url                      : https://mylove-xab.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "MyLove-XAB/MyLove-XAB.github.io"
@@ -26,7 +26,7 @@ author:
   pronouns         : # example: "she/her"  
   bio              : "Better to run than curse the road"
   location         : "Qingdao, China"
-  employer         : "China University of Petroleum"
+  employer         : "China University of Petroleum (East China)"
   uri              : # URL
   email            : "upc20xab@s.upc.edu.cn" 
 
@@ -43,7 +43,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "https://github.com/MyLove-XAB"
+  github           : "MyLove-XAB"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
